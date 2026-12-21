@@ -206,4 +206,4 @@ if (require.main === module) {
   process.exit(0);
 }
 
-module.exports = { analyzeTurn, decide, topicOf, slugify, slugOf, projectRoot, findHeading, MIN_TOOLS };
+module.exports = { analyzeTurn, decide, topicOf, slugify, slugOf, projectRoot, findHeading, isHumanPrompt, MIN_TOOLS, RESUMED_LINE };
