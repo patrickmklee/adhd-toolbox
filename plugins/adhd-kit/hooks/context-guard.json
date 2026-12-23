@@ -1,0 +1,7 @@
+{
+  "_note": "Context-length guard thresholds, in tokens. 'models' keys are exact model ids, or a prefix ending in '*' (the longest matching prefix wins; an exact id beats any prefix). Unlisted models use 'default'. 'approachFraction' (0-1, null = off) adds one earlier 'approaching' notice at that fraction of the threshold.",
+  "_default_source": "Decided 2026-12-22: one 400,000 threshold for every model, no per-model entries. A judgement call, not a measured quality limit: no source gives a token threshold that holds across models.",
+  "default": 400000,
+  "approachFraction": null,
+  "models": {}
+}
